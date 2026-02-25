@@ -1,0 +1,46 @@
+{
+  "testName": "dn1-red-formato-incorreto",
+  "startTime": "2026-02-25T21:35:55.899Z",
+  "endTime": "2026-02-25T21:35:56.176Z",
+  "duration": "277ms",
+  "summary": {
+    "totalRequests": 0,
+    "totalResponses": 0,
+    "totalValidations": 1,
+    "validationsPassed": 1,
+    "validationsFailed": 0,
+    "totalErrors": 1,
+    "processoIds": []
+  },
+  "requests": [],
+  "responses": [],
+  "validations": [
+    {
+      "timestamp": "2026-02-25T21:35:56.166Z",
+      "description": "Formato incorreto foi rejeitado",
+      "passed": true,
+      "value": 400
+    }
+  ],
+  "processoIds": [],
+  "errors": [
+    {
+      "timestamp": "2026-02-25T21:35:56.160Z",
+      "message": "Request failed with status code 400",
+      "stack": "AxiosError: Request failed with status code 400\n    at settle (C:\\Users\\Inteli\\Documents\\GitHub\\testesBusinessDrivers\\node_modules\\axios\\lib\\core\\settle.js:19:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Inteli\\Documents\\GitHub\\testesBusinessDrivers\\node_modules\\axios\\lib\\adapters\\http.js:798:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1696:12)\n    at processTicksAndRejections (node:internal/process/task_queues:82:21)\n    at Axios.request (C:\\Users\\Inteli\\Documents\\GitHub\\testesBusinessDrivers\\node_modules\\axios\\lib\\core\\Axios.js:46:41)\n    at processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at Object.<anonymous> (C:\\Users\\Inteli\\Documents\\GitHub\\testesBusinessDrivers\\tests\\dn1-upload-red.test.js:182:18)",
+      "response": {
+        "status": 400,
+        "data": {
+          "erros": [
+            {
+              "nome": "formato_incorreto_dn1_red.json",
+              "codigo": 400,
+              "mensagem": "Arquivo não identificado [text/plain]"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "logs": []
+}

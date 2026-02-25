@@ -1,0 +1,38 @@
+{
+  "testName": "dn2-red-sem-autenticacao",
+  "startTime": "2026-02-25T21:36:31.970Z",
+  "endTime": "2026-02-25T21:36:32.960Z",
+  "duration": "990ms",
+  "summary": {
+    "totalRequests": 0,
+    "totalResponses": 0,
+    "totalValidations": 1,
+    "validationsPassed": 1,
+    "validationsFailed": 0,
+    "totalErrors": 1,
+    "processoIds": []
+  },
+  "requests": [],
+  "responses": [],
+  "validations": [
+    {
+      "timestamp": "2026-02-25T21:36:32.949Z",
+      "description": "Autenticação é obrigatória",
+      "passed": true,
+      "value": 401
+    }
+  ],
+  "processoIds": [],
+  "errors": [
+    {
+      "timestamp": "2026-02-25T21:36:32.946Z",
+      "message": "Request failed with status code 401",
+      "stack": "AxiosError: Request failed with status code 401\n    at settle (C:\\Users\\Inteli\\Documents\\GitHub\\testesBusinessDrivers\\node_modules\\axios\\lib\\core\\settle.js:19:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Inteli\\Documents\\GitHub\\testesBusinessDrivers\\node_modules\\axios\\lib\\adapters\\http.js:798:11)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1696:12)\n    at processTicksAndRejections (node:internal/process/task_queues:82:21)\n    at Axios.request (C:\\Users\\Inteli\\Documents\\GitHub\\testesBusinessDrivers\\node_modules\\axios\\lib\\core\\Axios.js:46:41)\n    at processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at Object.<anonymous> (C:\\Users\\Inteli\\Documents\\GitHub\\testesBusinessDrivers\\tests\\dn2-auditoria-red.test.js:292:24)",
+      "response": {
+        "status": 401,
+        "data": "app-key unauthorized"
+      }
+    }
+  ],
+  "logs": []
+}

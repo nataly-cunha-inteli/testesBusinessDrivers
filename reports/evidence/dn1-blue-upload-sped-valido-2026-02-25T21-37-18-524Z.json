@@ -1,0 +1,167 @@
+{
+  "testName": "dn1-blue-upload-sped-valido",
+  "startTime": "2026-02-25T21:37:17.094Z",
+  "endTime": "2026-02-25T21:37:18.523Z",
+  "duration": "1429ms",
+  "summary": {
+    "totalRequests": 1,
+    "totalResponses": 2,
+    "totalValidations": 5,
+    "validationsPassed": 5,
+    "validationsFailed": 0,
+    "totalErrors": 0,
+    "processoIds": [
+      10317
+    ]
+  },
+  "requests": [
+    {
+      "timestamp": "2026-02-25T21:37:18.148Z",
+      "method": "POST",
+      "endpoint": "/upload",
+      "fileName": "sped-fiscal-dn1-blue.txt",
+      "fileSize": 356937
+    }
+  ],
+  "responses": [
+    {
+      "timestamp": "2026-02-25T21:37:18.148Z",
+      "status": 200,
+      "statusText": "OK",
+      "data": {
+        "processos": [
+          {
+            "id": 10317,
+            "nome": "sped-fiscal-dn1-blue.txt",
+            "dataHoraCriacao": "25-02-2026 18:37:18",
+            "arquivoId": 10395
+          }
+        ]
+      },
+      "headers": {
+        "vary": "Origin,Access-Control-Request-Method,Access-Control-Request-Headers",
+        "content-type": "application/json",
+        "content-length": "120",
+        "via": "1.1 google",
+        "date": "Wed, 25 Feb 2026 21:37:16 GMT",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T21:37:18.515Z",
+      "status": 200,
+      "statusText": "OK",
+      "data": {
+        "id": 10317,
+        "nome": "sped-fiscal-dn1-blue.txt",
+        "dataHoraCriacao": "25-02-2026 18:37:19",
+        "dataHoraInicio": null,
+        "dataHoraFim": null,
+        "status": 100,
+        "arquivoId": 10395,
+        "dataHoraExportacao": null,
+        "quantidadeResultado": null,
+        "quantidadeTotal": 0,
+        "razaoSocial": "SPARK LUBRIFICANTES LTDA",
+        "cnpj": "03099254000105",
+        "uf": "SP",
+        "mesRef": "202502",
+        "nomeUsuario": "Intelli ",
+        "finalidade": 1,
+        "situacao": null,
+        "processoPai": 10317,
+        "diagnostico": {
+          "erro": 0,
+          "beneficio": 0,
+          "relatorio": 0,
+          "advertencia": 0
+        },
+        "produto": {
+          "id": 1,
+          "nome": "SPED FISCAL",
+          "prefixo": "SPF",
+          "ativo": true,
+          "contaId": null
+        },
+        "informacao": {
+          "mesRef": "202502",
+          "cnpj": "03099254000105",
+          "ie": "188162926110",
+          "razaoSocial": "SPARK LUBRIFICANTES LTDA",
+          "uf": "SP",
+          "layout": "spedfiscal",
+          "finalidade": 1,
+          "tipoEntrega": "AUTOMÁTICA",
+          "indiceInicial": 1,
+          "finalArquivo": "9999",
+          "produtoId": 1,
+          "encode": "windows-1252",
+          "versao": "19"
+        },
+        "arquivos": [],
+        "dataTransmissao": null,
+        "advertencia": false
+      },
+      "headers": {
+        "access-control-allow-origin": "*",
+        "access-control-allow-methods": "POST, GET, OPTIONS, DELETE, PUT, PATCH",
+        "access-control-max-age": "3600",
+        "access-control-allow-credentials": "true",
+        "access-control-allow-headers": "Origin,Accept,X-Requested-With,Content-Type,Access-Control-Request-Method,Access-Control-Request-Headers,Authorization,app-key,account-key,ctax-tkn,Access-Control-Allow-Origin,Cache-Control",
+        "access-control-expose-headers": "Content-Disposition",
+        "vary": "Origin,Access-Control-Request-Method,Access-Control-Request-Headers",
+        "content-type": "application/json",
+        "date": "Wed, 25 Feb 2026 21:37:19 GMT",
+        "via": "1.1 google",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+        "transfer-encoding": "chunked"
+      }
+    }
+  ],
+  "validations": [
+    {
+      "timestamp": "2026-02-25T21:37:18.158Z",
+      "description": "Status HTTP 2xx (sucesso)",
+      "passed": true,
+      "value": 200
+    },
+    {
+      "timestamp": "2026-02-25T21:37:18.169Z",
+      "description": "Propriedade \"processos\" é array",
+      "passed": true,
+      "value": null
+    },
+    {
+      "timestamp": "2026-02-25T21:37:18.173Z",
+      "description": "Array processos não vazio",
+      "passed": true,
+      "value": 1
+    },
+    {
+      "timestamp": "2026-02-25T21:37:18.190Z",
+      "description": "arquivoId válido",
+      "passed": true,
+      "value": 10395
+    },
+    {
+      "timestamp": "2026-02-25T21:37:18.516Z",
+      "description": "Processo pode ser consultado",
+      "passed": true,
+      "value": 10317
+    }
+  ],
+  "processoIds": [
+    {
+      "timestamp": "2026-02-25T21:37:18.187Z",
+      "processoId": 10317
+    }
+  ],
+  "errors": [],
+  "logs": [
+    {
+      "timestamp": "2026-02-25T21:37:17.114Z",
+      "level": "info",
+      "message": "Arquivo carregado: sped-fiscal-dn1-blue.txt, tamanho: 356937 bytes"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "testName": "dn1-blue-multiplos-uploads",
+  "startTime": "2026-02-25T21:37:18.554Z",
+  "endTime": "2026-02-25T21:37:20.813Z",
+  "duration": "2259ms",
+  "summary": {
+    "totalRequests": 0,
+    "totalResponses": 3,
+    "totalValidations": 1,
+    "validationsPassed": 1,
+    "validationsFailed": 0,
+    "totalErrors": 0,
+    "processoIds": []
+  },
+  "requests": [],
+  "responses": [
+    {
+      "timestamp": "2026-02-25T21:37:19.319Z",
+      "status": 200,
+      "statusText": "OK",
+      "data": {
+        "processos": [
+          {
+            "id": 10320,
+            "nome": "sped-fiscal-dn1-blue-1.txt",
+            "dataHoraCriacao": "25-02-2026 18:37:19",
+            "arquivoId": 10397
+          }
+        ]
+      },
+      "headers": {
+        "vary": "Origin,Access-Control-Request-Method,Access-Control-Request-Headers",
+        "content-type": "application/json",
+        "content-length": "122",
+        "via": "1.1 google",
+        "date": "Wed, 25 Feb 2026 21:37:19 GMT",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T21:37:20.085Z",
+      "status": 200,
+      "statusText": "OK",
+      "data": {
+        "processos": [
+          {
+            "id": 10321,
+            "nome": "sped-fiscal-dn1-blue-2.txt",
+            "dataHoraCriacao": "25-02-2026 18:37:20",
+            "arquivoId": 10398
+          }
+        ]
+      },
+      "headers": {
+        "vary": "Origin,Access-Control-Request-Method,Access-Control-Request-Headers",
+        "content-type": "application/json",
+        "content-length": "122",
+        "via": "1.1 google",
+        "date": "Wed, 25 Feb 2026 21:37:20 GMT",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+      }
+    },
+    {
+      "timestamp": "2026-02-25T21:37:20.801Z",
+      "status": 200,
+      "statusText": "OK",
+      "data": {
+        "processos": [
+          {
+            "id": 10323,
+            "nome": "sped-fiscal-dn1-blue-3.txt",
+            "dataHoraCriacao": "25-02-2026 18:37:21",
+            "arquivoId": 10400
+          }
+        ]
+      },
+      "headers": {
+        "vary": "Origin,Access-Control-Request-Method,Access-Control-Request-Headers",
+        "content-type": "application/json",
+        "content-length": "122",
+        "via": "1.1 google",
+        "date": "Wed, 25 Feb 2026 21:37:21 GMT",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+      }
+    }
+  ],
+  "validations": [
+    {
+      "timestamp": "2026-02-25T21:37:20.807Z",
+      "description": "Taxa de sucesso",
+      "passed": true,
+      "value": "100%"
+    }
+  ],
+  "processoIds": [],
+  "errors": [],
+  "logs": []
+}

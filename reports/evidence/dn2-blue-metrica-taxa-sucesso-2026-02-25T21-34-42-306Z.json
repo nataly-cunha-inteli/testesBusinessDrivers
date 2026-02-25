@@ -1,0 +1,28 @@
+{
+  "testName": "dn2-blue-metrica-taxa-sucesso",
+  "startTime": "2026-02-25T21:31:27.103Z",
+  "endTime": "2026-02-25T21:34:42.304Z",
+  "duration": "195201ms",
+  "summary": {
+    "totalRequests": 0,
+    "totalResponses": 0,
+    "totalValidations": 1,
+    "validationsPassed": 0,
+    "validationsFailed": 1,
+    "totalErrors": 0,
+    "processoIds": []
+  },
+  "requests": [],
+  "responses": [],
+  "validations": [
+    {
+      "timestamp": "2026-02-25T21:34:42.302Z",
+      "description": "Taxa de sucesso DN2 ≥ 99%",
+      "passed": false,
+      "value": "0.00%"
+    }
+  ],
+  "processoIds": [],
+  "errors": [],
+  "logs": []
+}

@@ -1,0 +1,40 @@
+{
+  "name": "testes-business-drivers",
+  "version": "1.0.0",
+  "description": "Suite de testes automatizados focada em DN1 (Upload Confiável) e DN2 (Resultados de Auditoria) - Documentação de Direcionadores de Negócio como Código",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --verbose --forceExit",
+    "test:report": "jest --verbose --forceExit --coverage --reporters=default --reporters=jest-html-reporters",
+    "test:conectividade": "jest tests/00-conectividade.test.js --verbose --forceExit",
+    "test:dn1": "jest tests/dn1 --verbose --forceExit",
+    "test:dn1:blue": "jest tests/dn1-upload-blue.test.js --verbose --forceExit",
+    "test:dn1:red": "jest tests/dn1-upload-red.test.js --verbose --forceExit",
+    "test:dn2": "jest tests/dn2 --verbose --forceExit",
+    "test:dn2:blue": "jest tests/dn2-auditoria-blue.test.js --verbose --forceExit",
+    "test:dn2:red": "jest tests/dn2-auditoria-red.test.js --verbose --forceExit",
+    "test:blue": "jest tests/*-blue.test.js --verbose --forceExit",
+    "test:red": "jest tests/*-red.test.js --verbose --forceExit"
+  },
+  "keywords": [
+    "business-drivers",
+    "qualidade",
+    "testes",
+    "dn1",
+    "dn2",
+    "upload",
+    "auditoria",
+    "blue-team",
+    "red-team"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "axios": "^1.13.5",
+    "dotenv": "^17.2.4",
+    "form-data": "^4.0.5",
+    "jest": "^30.2.0",
+    "jest-html-reporters": "^3.1.7"
+  }
+}

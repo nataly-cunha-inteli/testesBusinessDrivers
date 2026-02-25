@@ -1,0 +1,3 @@
+ARQUIVO COM ESTRUTURA INVALIDA
+Este arquivo não segue o padrão SPED fiscal.
+Linha sem pipes e estrutura adequada.
